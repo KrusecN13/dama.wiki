@@ -4,7 +4,7 @@
 Osnovni načrt projekta, načrt sestave kode; razredi, metode,  ...  
 
 ### 2. teden: 
-Načrtovanje grafičnega vmesnika in začetek programiranja
+Dokončan vsebinski načrt, načrtovanje grafičnega vmesnika in začetek programiranja
 
 ### 3. teden: 
 Programiranje igre za dva igralca/testiranje
