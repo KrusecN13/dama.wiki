@@ -1,11 +1,19 @@
-**Časovni načrt:**
+# Časovni načrt:
 
-1 teden: osnutek kode v python; razredi, metode, ...  
+### 1. teden: 
+Osnovni načrt projekta, načrt sestave kode; razredi, metode,  ...  
 
-2 teden: načrtovanje grafičnega vmesnika in začetek programiranja
+### 2. teden: 
+Načrtovanje grafičnega vmesnika in začetek programiranja
 
-3 teden: programiranje/testiranje
+### 3. teden: 
+Programiranje igre za dva igralca/testiranje
 
-4 teden: testiranje, dokumentacija 
+### 4. teden: 
+Programiranje za igranje z računalnikom/testiranje, dokumentacija 
 
-5 teden: končni popravki ter priprava zagovora
+### 5. teden: 
+Končni popravki projekta, narejena dokumentacija
+
+### 6. teden: 
+Priprava zagovora
